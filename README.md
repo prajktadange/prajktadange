@@ -1,16 +1,41 @@
-## Hi there 👋
+Hi, I'm Prajkta Dange 👋
 
-<!--
-**Prajkta256Dange/Prajkta256Dange** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Pre-final-Year Electronics and Computer Engineering Student
 
-Here are some ideas to get you started:
+I'm an aspiring engineer interested in both Software Development and Embedded Systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning how software applications are built and how hardware and software interact in real-world systems. I believe in learning through practical implementation and building projects independently.
+
+👩‍💻 Technical Interests
+
+- Software Development
+- Embedded Systems
+- Microcontrollers and Embedded Programming
+- Problem Solving
+
+🛠️ Programming Skills
+
+- C Programming
+- Java
+- C++
+- Python
+  
+
+📚 Currently Learning
+
+- Embedded Systems and Microcontrollers
+- Programming and Problem Solving
+- Git and GitHub
+- Software Development Practices
+
+🚀 Projects
+
+I use this GitHub profile to document my academic projects, practical implementations, and technical learning journey.
+
+More projects will be added as I complete and improve them.
+
+🎯 Career Goal
+
+To develop strong engineering skills by combining software knowledge with hardware-oriented problem solving and practical project development.
+
+Learning continuously. Building practically. Improving consistently.
